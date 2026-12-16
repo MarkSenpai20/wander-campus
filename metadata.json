@@ -1,0 +1,6 @@
+{
+  "name": "WanderCampus — Venture Viability Analysis",
+  "description": "Offline-ready interactive startup pitch deck for WanderCampus, a gamified 2D digital campus replica SaaS platform developed at STI College Laoag under the Wadhwani Foundation Ignite Venture program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
